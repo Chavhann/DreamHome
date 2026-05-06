@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "backend": "file:.."
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.4",
+    "@vitejs/plugin-react": "^6.0.1"
+  }
+}
